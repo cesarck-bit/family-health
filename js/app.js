@@ -202,8 +202,10 @@ function mostrarPestana(persona) {
     contenido.append(contenidoResumen(persona));
   } else if (pestanaActiva === "Citas") {
     contenido.append(contenidoCitas(persona));
+  } else if (pestanaActiva === "Medicamentos") {
+    contenido.append(contenidoMedicamentos(persona));
   } else {
-    contenido.append(contenidoPendiente(pestanaActiva));
+    contenido.append(contenidoDiagnosticos(persona));
   }
 }
 
@@ -464,6 +466,14 @@ function navegar() {
       const citaId = Number(p[3]);
       if (p[4] === "editar") return mostrarFormularioCita(personaId, citaId);
       return mostrarCita(personaId, citaId);
+    }
+    if (p[2] === "medicamento") {
+      if (p[3] === "nuevo") return mostrarFormularioMedicamento(personaId, null);
+      if (p[4] === "editar") return mostrarFormularioMedicamento(personaId, Number(p[3]));
+    }
+    if (p[2] === "diagnostico") {
+      if (p[3] === "nuevo") return mostrarFormularioDiagnostico(personaId, null);
+      if (p[4] === "editar") return mostrarFormularioDiagnostico(personaId, Number(p[3]));
     }
     return mostrarPersona(personaId);
   }

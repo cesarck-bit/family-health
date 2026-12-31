@@ -42,6 +42,13 @@ const citas = [
 ];
 
 const diagnosticos = [
-  { id: 1, personaId: 2, nombre: "Diagnóstico de prueba A", fecha: "2024-06-01", estado: "activo", notas: "" },
-  { id: 2, personaId: 2, nombre: "Diagnóstico de prueba B", fecha: "2022-03-15", estado: "controlado", notas: "" }
+  { id: 1, personaId: 2, nombre: "Diagnóstico de prueba A", fecha: "2024-06-01", estado: "activo", notas: "Seguimiento cada 6 meses" },
+  { id: 2, personaId: 2, nombre: "Diagnóstico de prueba B", fecha: "2022-03-15", estado: "controlado", notas: "" },
+  { id: 3, personaId: 2, nombre: "Diagnóstico de prueba C", fecha: "2019-08-20", estado: "resuelto", notas: "" }
+];
+
+const medicamentos = [
+  { id: 1, personaId: 2, nombre: "Medicamento de prueba A", dosis: "1 tableta de 10 mg", horario: "Cada mañana", paraQue: "Control de presión", recetadoPor: "Dr. de prueba", desde: "2024-06-01", proximaReceta: "2027-01-20", estado: "actual" },
+  { id: 2, personaId: 2, nombre: "Medicamento de prueba B", dosis: "1 cápsula", horario: "Cada noche", paraQue: "Colesterol", recetadoPor: "Dr. de prueba", desde: "2023-02-10", proximaReceta: "", estado: "actual" },
+  { id: 3, personaId: 2, nombre: "Medicamento de prueba C", dosis: "5 ml", horario: "Cada 8 horas", paraQue: "Tratamiento corto", recetadoPor: "", desde: "2025-01-05", proximaReceta: "", estado: "anterior" }
 ];
