@@ -136,3 +136,52 @@ main {
 }
 
 .pendiente { color: #607080; text-align: center; padding: 24px 0; }
+
+
+
+.seccion { display: grid; gap: 10px; margin-bottom: 20px; }
+.seccion-titulo { margin: 0; font-size: 1rem; color: #1f6f8b; }
+
+.btn-primario, .btn-secundario, .btn-peligro {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primario { background: #1f6f8b; color: #fff; border: none; margin-bottom: 16px; }
+.btn-secundario { background: transparent; color: #1f6f8b; border: 2px solid #1f6f8b; }
+.btn-peligro { background: transparent; color: #b3261e; border: 2px solid #b3261e; }
+
+.acciones { display: grid; gap: 8px; margin: 16px 0 24px; }
+.acciones .btn-primario { margin-bottom: 0; }
+
+.insignia.alerta { background: #fdecea; color: #b3261e; }
+
+.campo { display: block; margin-bottom: 12px; }
+.campo .etiqueta { display: block; margin-bottom: 4px; }
+.campo input, .campo textarea, .campo select, .doc-fila input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c5d0da;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 1rem;
+  background: #fff;
+}
+.doc-fila { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.doc-fila input[type="text"] { flex: 1; }
+.doc-fila input[type="checkbox"] { width: 20px; height: 20px; flex: 0 0 auto; }
+.doc-hecho { text-decoration: line-through; color: #607080; }
+.btn-quitar {
+  flex: 0 0 auto;
+  border: none;
+  background: transparent;
+  color: #b3261e;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 6px;
+}
+
+
