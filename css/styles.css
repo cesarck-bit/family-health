@@ -70,3 +70,69 @@ main {
   font-weight: 600;
   cursor: pointer;
 }
+
+
+.encabezado { display: flex; align-items: center; gap: 12px; }
+
+.btn-volver {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tarjeta { cursor: pointer; }
+
+.pestanas {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #d9e2ea;
+}
+
+.pestana {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  border: none;
+  background: transparent;
+  color: #607080;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.pestana.activa {
+  color: #1f6f8b;
+  font-weight: 600;
+  border-bottom-color: #1f6f8b;
+}
+
+.bloque {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.bloque h3 { margin: 0 0 10px; font-size: 1rem; }
+
+.dato { margin: 0 0 8px; }
+.dato .etiqueta { display: block; }
+
+.insignia {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: #e3eef3;
+  color: #1f6f8b;
+  font-size: 0.75rem;
+}
+
+.pendiente { color: #607080; text-align: center; padding: 24px 0; }

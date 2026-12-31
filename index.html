@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -8,12 +9,20 @@
 </head>
 <body>
   <header class="encabezado">
-    <h1>Salud Familia</h1>
+    <button id="btn-volver" class="btn-volver" type="button" hidden>← Inicio</button>
+    <h1 id="titulo">Salud Familia</h1>
   </header>
 
   <main>
-    <section id="lista-personas" class="lista-personas"></section>
-    <button id="btn-agregar" class="btn-agregar" type="button">+ Agregar persona</button>
+    <section id="vista-inicio">
+      <div id="lista-personas" class="lista-personas"></div>
+      <button id="btn-agregar" class="btn-agregar" type="button">+ Agregar persona</button>
+    </section>
+
+    <section id="vista-persona" hidden>
+      <nav id="pestanas" class="pestanas"></nav>
+      <div id="contenido-pestana"></div>
+    </section>
   </main>
 
   <script src="js/data.js"></script>
