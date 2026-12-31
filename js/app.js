@@ -97,13 +97,17 @@ function mostrarInicio() {
 }
 
 // ---------- Vista persona: pestañas ----------
+
 function contenidoResumen(persona) {
   const frag = document.createDocumentFragment();
 
   const datos = el("div", "bloque");
   datos.append(el("h3", "", "Datos básicos"));
+  const nacimiento = persona.fechaNacimiento
+    ? formatearSoloFecha(persona.fechaNacimiento) + " (" + calcularEdad(persona.fechaNacimiento) + " años)"
+    : "";
   datos.append(
-    dato("Fecha de nacimiento", formatearSoloFecha(persona.fechaNacimiento) + " (" + calcularEdad(persona.fechaNacimiento) + " años)"),
+    dato("Fecha de nacimiento", nacimiento),
     dato("Cédula", persona.cedula),
     dato("EBAIS o clínica", persona.ebais)
   );
@@ -124,7 +128,11 @@ function contenidoResumen(persona) {
     });
   }
 
-  frag.append(datos, alergias, diag);
+  const editar = boton("Editar datos", "btn-secundario", () => {
+    location.hash = "persona/" + persona.id + "/editar";
+  });
+
+  frag.append(datos, alergias, diag, editar);
   return frag;
 }
 
@@ -460,7 +468,9 @@ function mostrarFormularioCita(personaId, citaId) {
 function navegar() {
   const p = location.hash.slice(1).split("/");
   if (p[0] === "persona" && p[1]) {
+    if (p[1] === "nueva") return mostrarFormularioPersona(null);
     const personaId = Number(p[1]);
+    if (p[2] === "editar") return mostrarFormularioPersona(personaId);
     if (p[2] === "cita") {
       if (p[3] === "nueva") return mostrarFormularioCita(personaId, null);
       const citaId = Number(p[3]);
