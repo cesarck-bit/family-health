@@ -132,7 +132,11 @@ function contenidoResumen(persona) {
     location.hash = "persona/" + persona.id + "/editar";
   });
 
-  frag.append(datos, alergias, diag, editar);
+  const llevar = boton("Llevar a la cita", "btn-primario", () => {
+    location.hash = "persona/" + persona.id + "/llevar";
+  });
+
+  frag.append(llevar, datos, alergias, diag, editar);
   return frag;
 }
 
@@ -471,6 +475,7 @@ function navegar() {
     if (p[1] === "nueva") return mostrarFormularioPersona(null);
     const personaId = Number(p[1]);
     if (p[2] === "editar") return mostrarFormularioPersona(personaId);
+     if (p[2] === "llevar") return mostrarLlevarCita(personaId);
     if (p[2] === "cita") {
       if (p[3] === "nueva") return mostrarFormularioCita(personaId, null);
       const citaId = Number(p[3]);

@@ -185,3 +185,11 @@ main {
 }
 
 
+.hoja-nombre { margin: 0 0 4px; font-size: 1.3rem; }
+
+@media print {
+  .encabezado, .no-imprimir { display: none !important; }
+  body { background: #fff; }
+  main { max-width: none; padding: 0; }
+  .bloque { box-shadow: none; border: 1px solid #999; break-inside: avoid; }
+}
